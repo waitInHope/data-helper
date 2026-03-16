@@ -1,0 +1,24 @@
+{
+  "name": "data-helper",
+  "private": true,
+  "version": "1.0.0",
+  "description": "数据助手 - 基于 Garfish 的微前端项目",
+  "scripts": {
+    "dev:platform": "pnpm -F @data-helper/platform dev",
+    "dev:gold-price-data": "pnpm -F @data-helper/gold-price-data dev",
+    "dev": "concurrently \"pnpm run dev:gold-price-data\" \"pnpm run dev:platform\"",
+    "build:platform": "pnpm -F @data-helper/platform build",
+    "build:gold-price-data": "pnpm -F @data-helper/gold-price-data build"
+  },
+  "keywords": [
+    "data-helper",
+    "garfish",
+    "micro-frontend",
+    "react"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
